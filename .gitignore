@@ -1,0 +1,14 @@
+.worktrees/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+uv.lock
+benchmark.db
+.venv/
+benchmark
+docs/
+benchmark.db
+tests/
+scripts/
+git_backup
+Instructions.md
